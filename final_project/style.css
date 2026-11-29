@@ -1,0 +1,273 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #b7b4a8;
+    font-family: "Comic Sans MS", "Segoe Print", cursive;
+    color: #806b5d;
+}
+
+/* MAIN PAPER */
+
+.website {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    min-height: 850px;
+    margin: 20px auto;
+    background-color: #f3eee2;
+    border: 1px solid #d5cbbb;
+    box-shadow: 3px 5px 12px rgba(0,0,0,0.15);
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 160px;
+    min-width: 160px;
+    border-right: 1px solid #b99e8c;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.sidebar a {
+    color: #806b5d;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.3;
+    transition: color 0.2s;
+}
+
+.sidebar a:hover {
+    color: #bd795e;
+    text-decoration: underline;
+}
+
+.contact-link {
+    margin-top: 40px;
+    margin-bottom: 5px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    padding: 20px 45px;
+    min-width: 0;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 0;
+    color: #927b6c;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/* HEADINGS */
+
+h2 {
+    font-size: 29px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* PIE BUTTONS */
+
+.pie-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.pie-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #806b5d;
+    font-family: inherit;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.2s;
+}
+
+.pie-button:hover {
+    transform: scale(1.08);
+}
+
+.fruit-picture {
+    width: 85px;
+    height: 85px;
+    border: 1px solid #a98e7a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    background-color: #f5f0e6;
+}
+
+/* MORE PIES */
+
+.more-pies {
+    font-size: 22px;
+    letter-spacing: 5px;
+    margin-left: 400px;
+    margin-top: -30px;
+}
+
+/* UPLOAD SECTION */
+
+.upload-section {
+    margin-top: 250px;
+    text-align: center;
+}
+
+.upload-section h2 {
+    font-size: 26px;
+}
+
+#pie-upload {
+    display: block;
+    margin: 15px auto;
+    color: #806b5d;
+    font-family: inherit;
+}
+
+#image-preview img {
+    max-width: 200px;
+    margin: 10px;
+    border: 2px solid #b99e8c;
+}
+
+/* OTHER PAGES */
+
+.hidden {
+    display: none;
+}
+
+#back-button {
+    background: none;
+    border: 1px solid #b99e8c;
+    padding: 8px 15px;
+    font-family: inherit;
+    color: #806b5d;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+#back-button:hover {
+    background-color: #e9dfd0;
+}
+
+#page-details h2 {
+    margin-top: 10px;
+}
+
+#page-details p,
+#page-details li {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.pie-description {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #eee5d8;
+    border: 1px solid #cbb9a5;
+    max-width: 650px;
+}
+
+.pie-description .big-fruit {
+    font-size: 65px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .website {
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .sidebar {
+        width: 115px;
+        min-width: 115px;
+        padding: 15px 8px;
+    }
+
+    .sidebar a {
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .pie-container {
+        gap: 10px;
+    }
+
+    .fruit-picture {
+        width: 65px;
+        height: 65px;
+    }
+
+    .pie-button {
+        font-size: 14px;
+    }
+
+    .upload-section {
+        margin-top: 150px;
+    }
+
+    .more-pies {
+        display: none;
+    }
+}
