@@ -68,7 +68,7 @@ const pies = {
             "Blueberries give this pie its beautiful deep purple-blue filling!"
     }
 
-     banana: {
+     pumpkin: {
         name: "Pumpkin Pie",
         emoji: "🎃",
         description:
