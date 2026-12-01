@@ -68,6 +68,17 @@ const pies = {
             "Blueberries give this pie its beautiful deep purple-blue filling!"
     }
 
+     banana: {
+        name: "Pumpkin Pie",
+        emoji: "🎃",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    }
+
 };
 
 
