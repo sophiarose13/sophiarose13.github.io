@@ -106,8 +106,7 @@ const pages = {
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
-            <p>Combine apples, cinnamon, sugar, and butter.
-            Bake in a flaky pie crust until golden.</p>
+            <p>[Natashas's Kitchen](https://natashaskitchen.com/apple-pie-recipe/)</p>
 
             <h3>⭐ Key Lime Pie</h3>
             <p>Mix key lime juice, condensed milk, and egg yolks.
