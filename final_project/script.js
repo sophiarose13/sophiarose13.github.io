@@ -66,7 +66,8 @@ const pies = {
             "Blueberries, sugar, flour, lemon juice, and butter.",
         fact:
             "Blueberries give this pie its beautiful deep purple-blue filling!"
-    }
+    }, 
+
 
      pumpkin: {
         name: "Pumpkin Pie",
@@ -77,7 +78,7 @@ const pies = {
             "Blueberries, sugar, flour, lemon juice, and butter.",
         fact:
             "Blueberries give this pie its beautiful deep purple-blue filling!"
-    }
+    },
 
 };
 
