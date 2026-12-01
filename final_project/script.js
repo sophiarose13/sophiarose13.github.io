@@ -33,7 +33,41 @@ const pies = {
             "Blueberries, sugar, flour, lemon juice, and butter.",
         fact:
             "Blueberries give this pie its beautiful deep purple-blue filling!"
+    },
+
+    lemon: {
+        name: "Lemon Meringue Pie",
+        emoji: "🍋",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    },
+
+    cherry: {
+        name: "Cherry Pie",
+        emoji: "🍒",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    },
+
+    banana: {
+        name: "Banana Cream Pie",
+        emoji: "🍌",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
     }
+
 };
 
 
