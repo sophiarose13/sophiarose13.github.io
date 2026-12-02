@@ -155,9 +155,7 @@ const pages = {
         facts: {
         title: "Fun Facts About Pies",
         content: `
-            <ul>
-                
-            </ul>
+          
                
         `
     },
