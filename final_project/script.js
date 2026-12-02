@@ -83,16 +83,29 @@ const pages = {
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
-            <p>Combine apples, cinnamon, sugar, and butter.
-            Bake in a flaky pie crust until golden.</p>
+           <p>
+  <a href="https://natashaskitchen.com/apple-pie-recipe/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Natasha's Kitchen
+  </a>
+</p>
 
             <h3>⭐ Key Lime Pie</h3>
-            <p>Mix key lime juice, condensed milk, and egg yolks.
-            Pour into a graham cracker crust and chill.</p>
+           <a href="https://www.momontimeout.com/best-key-lime-pie-recipe/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Mom on Timeout
+  </a>
+</p>
 
             <h3>⭐ Blueberry Pie</h3>
-            <p>Mix blueberries with sugar and flour.
-            Add to a pie crust and bake until bubbly.</p>
+             <a href="https://www.inspiredtaste.net/23159/homemade-blueberry-pie-recipe/"
+     target="_blank"
+     rel="noopener noreferrer">
+   Inspired Taste
+  </a>
+</p>
         `
     },
 
