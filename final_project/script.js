@@ -138,74 +138,72 @@ const pages = {
     content: `
         <p>Explore books inspired by pies!</p>
 
-        <br><br>
-
         <h3>Novels</h3>
 
         <p>
             <a href="https://www.goodreads.com/book/show/4667024-the-help"
                target="_blank"
                rel="noopener noreferrer">
-               The Help - Kathryn Stockett
+                The Help - Kathryn Stockett
             </a>
         </p>
 
         <p>
-            "Kathryn Stockett creates three extraordinary women whose determination to start a movement of their own forever changes a town, and the way women, mothers, daughters, caregivers, friends, view one another. A deeply moving novel filled with poignancy, humor, and hope, The Help is a timeless and universal story about the lines we abide by, and the ones we don't."
+            "Kathryn Stockett creates three extraordinary women whose determination to start a movement of their own forever changes a town..."
         </p>
-
-        <br><br>
 
         <p>
             <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
                target="_blank"
                rel="noopener noreferrer">
-               The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
+                The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
             </a>
         </p>
 
         <p>
-            "A moving tale of post-war friendship, love and books, The Guernsey Literary and Potato Peel Pie Society is a captivating and completely irresistible novel of enormous depth and heart."
+            "A moving tale of post-war friendship, love and books..."
         </p>
-
-        <br><br>
 
         <p>
             <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
                target="_blank"
                rel="noopener noreferrer">
-               Key Lime Sky - Al Hess
+                Key Lime Sky - Al Hess
             </a>
         </p>
 
         <p>
-            "Reality is folding in on itself, and it's suddenly a race against time to find the extraterrestrial source and destroy it before it consumes not only Muddy Gap but everything beyond. Denver's always been more outsider than hero, but he's determined to ensure that a world with Ezra and with pie still exists tomorrow."
+            "Reality is folding in on itself, and it's suddenly a race against time..."
         </p>
 
         <h3>Kid's Books</h3>
-    <p>
+
+        <p>
             <a href="https://www.goodreads.com/book/show/10284324-pie"
                target="_blank"
                rel="noopener noreferrer">
-               Pie - Sarah Weeks
+                Pie - Sarah Weeks
             </a>
         </p>
 
         <p>
-            "When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away, she takes with her the secret to her world-famous pie-crust recipe. Or does she? In her will, Polly leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo . . . and then leaves Lardo in the care of Alice."
+            "When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away..."
         </p>
-         <p>
+
+        <p>
             <a href="https://www.goodreads.com/book/show/20839543-the-truth-about-twinkie-pie"
                target="_blank"
                rel="noopener noreferrer">
-               The Truth About Twinkie Pie - Kat Yeh
+                The Truth About Twinkie Pie - Kat Yeh
             </a>
         </p>
 
         <p>
-           "A voice-driven middle-grade debut about the true meaning of family and friendship."
+            "A voice-driven middle-grade debut about the true meaning of family and friendship."
         </p>
-   
+    `
+},
+
 facts: {
     title: "Fun Facts About Pies",
     content: `
@@ -219,73 +217,73 @@ facts: {
     `
 },
 
-    famous: {
-        title: "Famous Pies",
-        content: `
-            <p>Some of the world's most famous pies include:</p>
+famous: {
+    title: "Famous Pies",
+    content: `
+        <p>Some of the world's most famous pies include:</p>
 
-            <h3>Apple Pie</h3>
-            <p>A classic dessert loved around the world.</p>
+        <h3>Apple Pie</h3>
+        <p>A classic dessert loved around the world.</p>
 
-            <h3>Pumpkin Pie</h3>
-            <p>A holiday favorite flavored with cinnamon and spices.</p>
+        <h3>Pumpkin Pie</h3>
+        <p>A holiday favorite flavored with cinnamon and spices.</p>
 
-            <h3>Key Lime Pie</h3>
-            <p>A famous Florida dessert with a tangy filling.</p>
+        <h3>Key Lime Pie</h3>
+        <p>A famous Florida dessert with a tangy filling.</p>
 
-            <h3>Pecan Pie</h3>
-            <p>A sweet pie filled with pecans and a rich filling.</p>
-        `
-    },
+        <h3>Pecan Pie</h3>
+        <p>A sweet pie filled with pecans and a rich filling.</p>
+    `
+},
 
-    history: {
-        title: "History of Pies",
-        content: `
-            <p>Pies have a long and interesting history!</p>
+history: {
+    title: "History of Pies",
+    content: `
+        <p>Pies have a long and interesting history!</p>
 
-            <h3>Ancient Times</h3>
-            <p>Early pies were made with pastry coverings
-            that helped protect their fillings.</p>
+        <h3>Ancient Times</h3>
+        <p>Early pies were made with pastry coverings that helped protect their fillings.</p>
 
-            <h3>Medieval Times</h3>
-            <p>Pies became popular in Europe and were often
-            filled with meat and vegetables.</p>
+        <h3>Medieval Times</h3>
+        <p>Pies became popular in Europe and were often filled with meat and vegetables.</p>
 
-            <h3>Modern Day</h3>
-            <p>Today, pies come in countless flavors, including
-            apple, blueberry, pumpkin, and key lime!</p>
-        `
-    },
+        <h3>Modern Day</h3>
+        <p>Today, pies come in countless flavors, including apple, blueberry, pumpkin, and key lime!</p>
+    `
+},
 
-    contact: {
-        title: "Contact Us!",
-        content: `
-            <p>We would love to hear from you!</p>
+contact: {
+    title: "Contact Us!",
+    content: `
+        <p>We would love to hear from you!</p>
 
-            <p>Have a favorite pie? Want to share a recipe?
-            Send us a message below!</p>
+        <p>
+            Have a favorite pie? Want to share a recipe?
+            Send us a message below!
+        </p>
 
-            <form id="contact-form">
-                <label>Your Name:</label><br>
-                <input type="text" placeholder="Enter your name" required>
-                <br><br>
+        <form id="contact-form">
+            <label>Your Name:</label><br>
+            <input type="text" placeholder="Enter your name" required>
 
-                <label>Your Email:</label><br>
-                <input type="email" placeholder="Enter your email" required>
-                <br><br>
+            <br><br>
 
-                <label>Your Message:</label><br>
-                <textarea placeholder="Write your message here!"
-                required></textarea>
-                <br><br>
+            <label>Your Email:</label><br>
+            <input type="email" placeholder="Enter your email" required>
 
-                <button type="submit">Send Message</button>
-            </form>
+            <br><br>
 
-            <p id="contact-result"></p>
-        `
-    }
-};
+            <label>Your Message:</label><br>
+            <textarea placeholder="Write your message here!" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="contact-result"></p>
+    `
+}
 
 
 // GET WEBSITE ELEMENTS
