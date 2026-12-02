@@ -136,24 +136,52 @@ const pages = {
     literature: {
         title: "Pie-Based Literature",
         content: `
-            <p>Explore books, poems, and stories inspired by pies!</p>
+            <p>Explore books inspired by pies!</p>
 
             <h3>Novels</h3>
              <a href="https://www.goodreads.com/book/show/4667024-the-help"
      target="_blank"
      rel="noopener noreferrer">
-     The Help
+     The Help - Kathryn Stockett
      </a>
 </p>
-           <p>Kathryn Stockett creates three extraordinary women whose determination to start a movement
+           <p>"Kathryn Stockett creates three extraordinary women whose determination to start a movement
             of their own forever changes a town, and the way women, mothers, daughters, caregivers, 
             friends, view one another. A deeply moving novel filled with poignancy, humor, and hope,
-             The Help is a timeless and universal story about the lines we abide by, and the ones we don't.</p>
+             The Help is a timeless and universal story about the lines we abide by, and the ones we don't."</p>
 
-            <h3>Pie in Children's Literature</h3>
-            <p>Pies appear in many beloved children's stories,
-            often representing comfort, family, and celebration.</p>
-        `
+             <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
+     target="_blank"
+     rel="noopener noreferrer">
+     The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
+     </a>
+</p>
+<p>"A moving tale of post-war friendship, love and books, The Guernsey Literary and Potato Peel Society 
+is a captivating and completely irresistible novel of enormous depth and heart."</p>
+
+  <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
+     target="_blank"
+     rel="noopener noreferrer">
+     Key Lime Sky - Al Hess
+     </a>
+     <p>Reality is folding in on itself, and it’s suddenly a race against time to find the extraterrestrial
+     source and destroy it before it consumes not only Muddy Gap but everything beyond. Denver’s 
+     always been more outsider than hero, but he’s determined to ensure that a world with Ezra – and with pie 
+     – still exists tomorrow.</p>
+
+
+            <h3>Kid's Books</h3>
+     <a href="https://www.goodreads.com/book/show/10284324-pie"
+     target="_blank"
+     rel="noopener noreferrer">
+     Pie - Sarah Weeks 
+     </a>
+     </p>
+        `<p>When Alice's Aunt Polly, the Pie 
+        Queen of Ipswitch, passes away, she takes with her the
+         secret to her world-famous pie-crust recipe. Or does she? In her will, Polly 
+         leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo . . . 
+         and then leaves Lardo in the care of Alice.</p>
     },
 
     facts: {
