@@ -138,9 +138,17 @@ const pages = {
         content: `
             <p>Explore books, poems, and stories inspired by pies!</p>
 
-            <h3>American Pie</h3>
-            <p>Discover how pie has become a symbol in American
-            stories and culture.</p>
+            <h3>Novels</h3>
+             <a href="https://www.goodreads.com/book/show/4667024-the-help"
+     target="_blank"
+     rel="noopener noreferrer">
+     The Help
+     </a>
+</p>
+           <p>Kathryn Stockett creates three extraordinary women whose determination to start a movement
+            of their own forever changes a town, and the way women, mothers, daughters, caregivers, 
+            friends, view one another. A deeply moving novel filled with poignancy, humor, and hope,
+             The Help is a timeless and universal story about the lines we abide by, and the ones we don't.</p>
 
             <h3>Pie in Children's Literature</h3>
             <p>Pies appear in many beloved children's stories,
