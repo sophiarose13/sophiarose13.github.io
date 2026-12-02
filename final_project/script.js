@@ -127,18 +127,16 @@ const pages = {
              The Help is a timeless and universal story about the lines we abide by, and the ones we don't.</p>
 
     
-    }, 
+    },
 
-    facts: {
+    
+        facts: {
         title: "Fun Facts About Pies",
         content: `
             <ul>
-                <li>Pie has been enjoyed for hundreds of years.</li>
-                <li>There are both sweet and savory pies.</li>
-                <li>Apple pie is a popular American dessert.</li>
-                <li>National Pie Day is celebrated on January 23.</li>
-                <li>Pie crust can be made with butter or shortening.</li>
+                
             </ul>
+               
         `
     },
 
