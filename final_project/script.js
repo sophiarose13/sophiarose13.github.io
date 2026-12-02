@@ -1,4 +1,3 @@
-
 // PIE INFORMATION
 
 const pies = {
@@ -33,53 +32,7 @@ const pies = {
             "Blueberries, sugar, flour, lemon juice, and butter.",
         fact:
             "Blueberries give this pie its beautiful deep purple-blue filling!"
-    },
-
-    lemon: {
-        name: "Lemon Meringue Pie",
-        emoji: "🍋",
-        description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
-        ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
-        fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
-    },
-
-    cherry: {
-        name: "Cherry Pie",
-        emoji: "🍒",
-        description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
-        ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
-        fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
-    },
-
-    banana: {
-        name: "Banana Cream Pie",
-        emoji: "🍌",
-        description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
-        ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
-        fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
-    }, 
-
-
-     pumpkin: {
-        name: "Pumpkin Pie",
-        emoji: "🎃",
-        description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
-        ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
-        fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
-    },
-
+    }
 };
 
 
@@ -106,184 +59,114 @@ const pages = {
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
-           <p>
-  <a href="https://natashaskitchen.com/apple-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Natasha's Kitchen
-  </a>
-</p>
-            
+            <p>Combine apples, cinnamon, sugar, and butter.
+            Bake in a flaky pie crust until golden.</p>
 
             <h3>⭐ Key Lime Pie</h3>
-            <a href="https://www.momontimeout.com/best-key-lime-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Mom on Timeout
-  </a>
-</p>
+            <p>Mix key lime juice, condensed milk, and egg yolks.
+            Pour into a graham cracker crust and chill.</p>
 
             <h3>⭐ Blueberry Pie</h3>
-            <a href="https://www.inspiredtaste.net/23159/homemade-blueberry-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-   Inspired Taste
-  </a>
-</p>
+            <p>Mix blueberries with sugar and flour.
+            Add to a pie crust and bake until bubbly.</p>
         `
     },
 
-   literature: {
-    title: "Pie-Based Literature",
-    content: `
-        <p>Explore books inspired by pies!</p>
+    literature: {
+        title: "Pie-Based Literature",
+        content: `
+            <p>Explore books, poems, and stories inspired by pies!</p>
 
-        <h3>Novels</h3>
+            <h3>American Pie</h3>
+            <p>Discover how pie has become a symbol in American
+            stories and culture.</p>
 
-        <p>
-            <a href="https://www.goodreads.com/book/show/4667024-the-help"
-               target="_blank"
-               rel="noopener noreferrer">
-                The Help - Kathryn Stockett
-            </a>
-        </p>
+            <h3>Pie in Children's Literature</h3>
+            <p>Pies appear in many beloved children's stories,
+            often representing comfort, family, and celebration.</p>
+        `
+    },
 
-        <p>
-            "Kathryn Stockett creates three extraordinary women whose determination to start a movement of their own forever changes a town..."
-        </p>
+    facts: {
+        title: "Fun Facts About Pies",
+        content: `
+            <ul>
+                <li>Pie has been enjoyed for hundreds of years.</li>
+                <li>There are both sweet and savory pies.</li>
+                <li>Apple pie is a popular American dessert.</li>
+                <li>National Pie Day is celebrated on January 23.</li>
+                <li>Pie crust can be made with butter or shortening.</li>
+            </ul>
+        `
+    },
 
-        <p>
-            <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
-               target="_blank"
-               rel="noopener noreferrer">
-                The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
-            </a>
-        </p>
+    famous: {
+        title: "Famous Pies",
+        content: `
+            <p>Some of the world's most famous pies include:</p>
 
-        <p>
-            "A moving tale of post-war friendship, love and books..."
-        </p>
+            <h3>Apple Pie</h3>
+            <p>A classic dessert loved around the world.</p>
 
-        <p>
-            <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
-               target="_blank"
-               rel="noopener noreferrer">
-                Key Lime Sky - Al Hess
-            </a>
-        </p>
+            <h3>Pumpkin Pie</h3>
+            <p>A holiday favorite flavored with cinnamon and spices.</p>
 
-        <p>
-            "Reality is folding in on itself, and it's suddenly a race against time..."
-        </p>
+            <h3>Key Lime Pie</h3>
+            <p>A famous Florida dessert with a tangy filling.</p>
 
-        <h3>Kid's Books</h3>
+            <h3>Pecan Pie</h3>
+            <p>A sweet pie filled with pecans and a rich filling.</p>
+        `
+    },
 
-        <p>
-            <a href="https://www.goodreads.com/book/show/10284324-pie"
-               target="_blank"
-               rel="noopener noreferrer">
-                Pie - Sarah Weeks
-            </a>
-        </p>
+    history: {
+        title: "History of Pies",
+        content: `
+            <p>Pies have a long and interesting history!</p>
 
-        <p>
-            "When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away..."
-        </p>
+            <h3>Ancient Times</h3>
+            <p>Early pies were made with pastry coverings
+            that helped protect their fillings.</p>
 
-        <p>
-            <a href="https://www.goodreads.com/book/show/20839543-the-truth-about-twinkie-pie"
-               target="_blank"
-               rel="noopener noreferrer">
-                The Truth About Twinkie Pie - Kat Yeh
-            </a>
-        </p>
+            <h3>Medieval Times</h3>
+            <p>Pies became popular in Europe and were often
+            filled with meat and vegetables.</p>
 
-        <p>
-            "A voice-driven middle-grade debut about the true meaning of family and friendship."
-        </p>
-    `
-},
+            <h3>Modern Day</h3>
+            <p>Today, pies come in countless flavors, including
+            apple, blueberry, pumpkin, and key lime!</p>
+        `
+    },
 
-facts: {
-    title: "Fun Facts About Pies",
-    content: `
-        <ul>
-            <li>Pie has been enjoyed for hundreds of years.</li>
-            <li>There are both sweet and savory pies.</li>
-            <li>Apple pie is a popular American dessert.</li>
-            <li>National Pie Day is celebrated on January 23.</li>
-            <li>Pie crust can be made with butter or shortening.</li>
-        </ul>
-    `
-},
+    contact: {
+        title: "Contact Us!",
+        content: `
+            <p>We would love to hear from you!</p>
 
-famous: {
-    title: "Famous Pies",
-    content: `
-        <p>Some of the world's most famous pies include:</p>
+            <p>Have a favorite pie? Want to share a recipe?
+            Send us a message below!</p>
 
-        <h3>Apple Pie</h3>
-        <p>A classic dessert loved around the world.</p>
+            <form id="contact-form">
+                <label>Your Name:</label><br>
+                <input type="text" placeholder="Enter your name" required>
+                <br><br>
 
-        <h3>Pumpkin Pie</h3>
-        <p>A holiday favorite flavored with cinnamon and spices.</p>
+                <label>Your Email:</label><br>
+                <input type="email" placeholder="Enter your email" required>
+                <br><br>
 
-        <h3>Key Lime Pie</h3>
-        <p>A famous Florida dessert with a tangy filling.</p>
+                <label>Your Message:</label><br>
+                <textarea placeholder="Write your message here!"
+                required></textarea>
+                <br><br>
 
-        <h3>Pecan Pie</h3>
-        <p>A sweet pie filled with pecans and a rich filling.</p>
-    `
-},
+                <button type="submit">Send Message</button>
+            </form>
 
-history: {
-    title: "History of Pies",
-    content: `
-        <p>Pies have a long and interesting history!</p>
-
-        <h3>Ancient Times</h3>
-        <p>Early pies were made with pastry coverings that helped protect their fillings.</p>
-
-        <h3>Medieval Times</h3>
-        <p>Pies became popular in Europe and were often filled with meat and vegetables.</p>
-
-        <h3>Modern Day</h3>
-        <p>Today, pies come in countless flavors, including apple, blueberry, pumpkin, and key lime!</p>
-    `
-},
-
-contact: {
-    title: "Contact Us!",
-    content: `
-        <p>We would love to hear from you!</p>
-
-        <p>
-            Have a favorite pie? Want to share a recipe?
-            Send us a message below!
-        </p>
-
-        <form id="contact-form">
-            <label>Your Name:</label><br>
-            <input type="text" placeholder="Enter your name" required>
-
-            <br><br>
-
-            <label>Your Email:</label><br>
-            <input type="email" placeholder="Enter your email" required>
-
-            <br><br>
-
-            <label>Your Message:</label><br>
-            <textarea placeholder="Write your message here!" required></textarea>
-
-            <br><br>
-
-            <button type="submit">Send Message</button>
-        </form>
-
-        <p id="contact-result"></p>
-    `
-}
+            <p id="contact-result"></p>
+        `
+    }
+};
 
 
 // GET WEBSITE ELEMENTS
