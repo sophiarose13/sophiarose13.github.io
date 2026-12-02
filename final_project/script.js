@@ -133,55 +133,69 @@ const pages = {
         `
     },
 
-    literature: {
-        title: "Pie-Based Literature",
-        content: `
-            <p>Explore books inspired by pies!</p>
+   literature: {
+    title: "Pie-Based Literature",
+    content: `
+        <p>Explore books inspired by pies!</p>
 
-            <h3>Novels</h3>
-             <a href="https://www.goodreads.com/book/show/4667024-the-help"
-     target="_blank"
-     rel="noopener noreferrer">
-     The Help - Kathryn Stockett
-     </a>
-</p>
-           <p>"Kathryn Stockett creates three extraordinary women whose determination to start a movement
-            of their own forever changes a town, and the way women, mothers, daughters, caregivers, 
-            friends, view one another. A deeply moving novel filled with poignancy, humor, and hope,
-             The Help is a timeless and universal story about the lines we abide by, and the ones we don't."</p>
+        <br><br>
 
-             <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
-     target="_blank"
-     rel="noopener noreferrer">
-     The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
-     </a>
-</p>
-<p>"A moving tale of post-war friendship, love and books, The Guernsey Literary and Potato Peel Society 
-is a captivating and completely irresistible novel of enormous depth and heart."</p>
+        <h3>Novels</h3>
 
-  <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
-     target="_blank"
-     rel="noopener noreferrer">
-     Key Lime Sky - Al Hess
-     </a>
-     <p>"Reality is folding in on itself, and it’s suddenly a race against time to find the extraterrestrial
-     source and destroy it before it consumes not only Muddy Gap but everything beyond. Denver’s 
-     always been more outsider than hero, but he’s determined to ensure that a world with Ezra – and with pie 
-     – still exists tomorrow."</p>
+        <p>
+            <a href="https://www.goodreads.com/book/show/4667024-the-help"
+               target="_blank"
+               rel="noopener noreferrer">
+               The Help - Kathryn Stockett
+            </a>
+        </p>
 
+        <p>
+            "Kathryn Stockett creates three extraordinary women whose determination to start a movement of their own forever changes a town, and the way women, mothers, daughters, caregivers, friends, view one another. A deeply moving novel filled with poignancy, humor, and hope, The Help is a timeless and universal story about the lines we abide by, and the ones we don't."
+        </p>
 
-    facts: {
-        title: "Fun Facts About Pies",
-        content: `
-            <ul>
-                <li>Pie has been enjoyed for hundreds of years.</li>
-                <li>There are both sweet and savory pies.</li>
-                <li>Apple pie is a popular American dessert.</li>
-                <li>National Pie Day is celebrated on January 23.</li>
-                <li>Pie crust can be made with butter or shortening.</li>
-            </ul>
-        `
-    },
+        <br><br>
+
+        <p>
+            <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
+               target="_blank"
+               rel="noopener noreferrer">
+               The Guernsey Literary and Potato Peel Pie Society - Mary Ann Shaffer & Annie Barrows
+            </a>
+        </p>
+
+        <p>
+            "A moving tale of post-war friendship, love and books, The Guernsey Literary and Potato Peel Pie Society is a captivating and completely irresistible novel of enormous depth and heart."
+        </p>
+
+        <br><br>
+
+        <p>
+            <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
+               target="_blank"
+               rel="noopener noreferrer">
+               Key Lime Sky - Al Hess
+            </a>
+        </p>
+
+        <p>
+            "Reality is folding in on itself, and it's suddenly a race against time to find the extraterrestrial source and destroy it before it consumes not only Muddy Gap but everything beyond. Denver's always been more outsider than hero, but he's determined to ensure that a world with Ezra and with pie still exists tomorrow."
+        </p>
+    `
+},
+
+facts: {
+    title: "Fun Facts About Pies",
+    content: `
+        <ul>
+            <li>Pie has been enjoyed for hundreds of years.</li>
+            <li>There are both sweet and savory pies.</li>
+            <li>Apple pie is a popular American dessert.</li>
+            <li>National Pie Day is celebrated on January 23.</li>
+            <li>Pie crust can be made with butter or shortening.</li>
+        </ul>
+    `
+},
 
     famous: {
         title: "Famous Pies",
