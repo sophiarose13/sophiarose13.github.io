@@ -183,32 +183,29 @@ const pages = {
         </p>
 
         <h3>Kid's Books</h3>
-    `
     <p>
-    <a href="https://www.goodreads.com/book/show/20839543-the-truth-about-twinkie-pie"
-       target="_blank"
-       rel="noopener noreferrer">
-       The Truth About Twinkie Pie - Kat Yeh
-    </a>
-</p>
+            <a href="https://www.goodreads.com/book/show/10284324-pie"
+               target="_blank"
+               rel="noopener noreferrer">
+               Pie - Sarah Weeks
+            </a>
+        </p>
 
-<p>
-    "A voice-driven middle-grade debut about the true meaning of family and friendship."
-</p>
+        <p>
+            "When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away, she takes with her the secret to her world-famous pie-crust recipe. Or does she? In her will, Polly leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo . . . and then leaves Lardo in the care of Alice."
+        </p>
+         <p>
+            <a href="https://www.goodreads.com/book/show/20839543-the-truth-about-twinkie-pie"
+               target="_blank"
+               rel="noopener noreferrer">
+               The Truth About Twinkie Pie - Kat Yeh
+            </a>
+        </p>
 
-<br><br>
-
-<p>
-    <a href="https://www.goodreads.com/book/show/10284324-pie"
-       target="_blank"
-       rel="noopener noreferrer">
-       Pie - Sarah Weeks
-    </a>
-</p>
-
-<p>
-    "When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away, she takes with her the secret to her world-famous pie-crust recipe. Or does she? In her will, Polly leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo... and then leaves Lardo in the care of Alice."
-</p>
+        <p>
+           "A voice-driven middle-grade debut about the true meaning of family and friendship."
+        </p>
+   
 facts: {
     title: "Fun Facts About Pies",
     content: `
