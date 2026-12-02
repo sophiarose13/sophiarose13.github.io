@@ -106,10 +106,13 @@ const pages = {
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
-           
-const link = document.createElement("recipe");
-link.href = "https://natashaskitchen.com/apple-pie-recipe/";
-link.textContent = "Natasha's Kitchen";
+           <p>
+  <a href="https://natashaskitchen.com/apple-pie-recipe/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Natasha's Kitchen
+  </a>
+</p>
             
 
             <h3>⭐ Key Lime Pie</h3>
