@@ -33,6 +33,30 @@ const pies = {
         fact:
             "Blueberries give this pie its beautiful deep purple-blue filling!"
     }
+
+    banana: {
+        name: "Banana Cream Pie",
+        emoji: "🍌",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    }
+
+    pumpkin: {
+        name: "Pumpkin Pie",
+        emoji: "🎃",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    }
+
+
 };
 
 
@@ -119,6 +143,11 @@ const pages = {
         `
     },
 
+<<<<<<< HEAD
+  
+    `
+},
+=======
     history: {
         title: "History of Pies",
         content: `
@@ -137,6 +166,7 @@ const pages = {
             apple, blueberry, pumpkin, and key lime!</p>
         `
     },
+>>>>>>> d57e5b3f26c700d1b40a85ea3760c8914657a812
 
     contact: {
         title: "Contact Us!",
