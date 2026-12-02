@@ -181,7 +181,27 @@ const pages = {
         <p>
             "Reality is folding in on itself, and it's suddenly a race against time to find the extraterrestrial source and destroy it before it consumes not only Muddy Gap but everything beyond. Denver's always been more outsider than hero, but he's determined to ensure that a world with Ezra and with pie still exists tomorrow."
         </p>
+
+        <h3>Kid's Books</h3>
     `
+     <p>
+            <a href="https://www.goodreads.com/book/show/20839543-the-truth-about-twinkie-pie"
+               target="_blank"
+               rel="noopener noreferrer">
+               The Truth About Twinkie Pie - Kat Yeh
+            </a>
+        </p>
+        <p>"A voice-driven middle-grade debut about the true meaning of family and friendship." </p>
+
+         <p>
+            <a href="https://www.goodreads.com/book/show/10284324-pie"
+               target="_blank"
+               rel="noopener noreferrer">
+              Pie - Sarah Weeks
+            </a>
+        </p>
+        <p>"When Alice's Aunt Polly, the Pie Queen of Ipswitch, passes away, she takes with her the secret to her world-famous pie-crust recipe. Or does she? In her will, Polly leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo . . . and then leaves Lardo in the care of Alice." </p>
+        
 },
 
 facts: {
