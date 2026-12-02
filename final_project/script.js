@@ -177,11 +177,10 @@ is a captivating and completely irresistible novel of enormous depth and heart."
      Pie - Sarah Weeks 
      </a>
      </p>
-        `<p>When Alice's Aunt Polly, the Pie 
-        Queen of Ipswitch, passes away, she takes with her the
-         secret to her world-famous pie-crust recipe. Or does she? In her will, Polly 
-         leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, Lardo . . . 
-         and then leaves Lardo in the care of Alice.</p>
+    <p>When Alice's Aunt Polly, the Pie Queen of Ipswitch, 
+    passes away, she takes with her the secret to her world-famous pie-crust recipe. 
+    Or does she? In her will, Polly leaves the recipe to her extraordinarily fat, remarkably disagreeable cat, 
+    Lardo . . . and then leaves Lardo in the care of Alice.</p>
     },
 
     facts: {
