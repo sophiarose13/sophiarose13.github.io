@@ -156,6 +156,50 @@ const pages = {
                 a timeless and universal story about the lines we abide by,
                 and the ones we don't."
             </p>
+
+            <p>
+                <a href="https://www.goodreads.com/book/show/8013752-the-guernsey-literary-and-potato-peel-pie-society"
+                target="_blank"
+                rel="noopener noreferrer">
+                The Guernsey Literary and Potato Peel Pie Society 
+                </a>
+                </p>
+
+                <p>
+                "A moving tale of post-war friendship, love and books, The Guernsey Literary and Potato Peel Society 
+                is a captivating and completely irresistible novel of enormous depth and heart."
+                </p>
+         <p>
+                <a href="https://www.goodreads.com/book/show/40390755-summer-of-a-thousand-pies"
+                target="_blank"
+                rel="noopener noreferrer">
+                Summer of a Thousand Pies 
+                </a>
+                </p>
+
+                <p>
+                "When twelve-year-old Cady Bennett is sent to live with the aunt she didn't even know she 
+                had in the quaint mountain town of Julian, she doesn't know what to expect. 
+                Cady isn't used to stability, or even living inside, after growing up homeless in San Diego with her dad.
+                Now she's staying in her mother's old room, exploring the countryside filled with apple orchards and pie shops, 
+                making friends, and working in Aunt Shell's own pie shop-and soon, Cady starts to feel like she belongs."
+                </p>
+
+                  <p>
+                <a href="https://www.goodreads.com/book/show/203159077-key-lime-sky"
+                target="_blank"
+                rel="noopener noreferrer">
+                Key Lime Sky
+                </a>
+                </p>
+
+                <p>
+                "Reality is folding in on itself, and it's suddenly a race against time to find the 
+                extraterrestrial source and destroy it before it consumes not only Muddy Gap but everything beyond.
+                 Denver's always been more outsider than hero, but he's determined to ensure that a world with Ezra - 
+                 and with pie - still exists tomorrow."
+                </p>
+
         `
     },
 
