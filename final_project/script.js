@@ -299,7 +299,7 @@ function restartQuiz() {
 
     recipes: {
         title: "Five Star Recipes",
-        content:`
+        content`
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
