@@ -272,7 +272,7 @@ const pages = {
         title: "What Pie Are You?",
         content: `
             <div id="pie-quiz">
-                <h2>🥧 What Pie Are You?</h2>
+                <h2>🥧 Find Out Your Flavor! 🥧</h2>
                 <p>Answer these fun questions to discover your pie personality!</p>
 
                 <div id="quiz-question"></div>
