@@ -183,24 +183,17 @@ const pages = {
     
 },
  
+    
+    const pages = {
     history: {
         title: "History of Pies",
-        content: `
-            <p>Pies have a long and interesting history!</p>
-
-            <h3>Ancient Times</h3>
-            <p>Early pies were made with pastry coverings
-            that helped protect their fillings.</p>
-
-            <h3>Medieval Times</h3>
-            <p>Pies became popular in Europe and were often
-            filled with meat and vegetables.</p>
-
-            <h3>Modern Day</h3>
-            <p>Today, pies come in countless flavors, including
-            apple, blueberry, pumpkin, and key lime!</p>
-        
+        content: `...`
     },
+    apple: {
+        title: "Apple Pie",
+        content: `...`
+    }
+};
 
     contact: {
         title: "Contact Us!",
