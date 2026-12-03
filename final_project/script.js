@@ -1,3 +1,84 @@
+const pies = {
+    apple: {
+        name: "Apple Pie",
+        emoji: "🍎",
+        description:
+            "Apple pie is a classic dessert made with fresh apples, cinnamon, sugar, and a flaky golden crust.",
+        ingredients:
+            "Apples, flour, butter, sugar, cinnamon, and nutmeg.",
+        fact:
+            "Apple pie is one of the most recognizable American desserts!"
+    },
+
+    keylime: {
+        name: "Key Lime Pie",
+        emoji: "🍋‍🟩",
+        description:
+            "Key Lime Pie is a refreshing dessert with a creamy, sweet, and tangy lime filling and a graham cracker crust.",
+        ingredients:
+            "Key lime juice, condensed milk, egg yolks, and graham crackers.",
+        fact:
+            "Key Lime Pie is the official state pie of Florida!"
+    },
+
+    blueberry: {
+        name: "Blueberry Pie",
+        emoji: "🫐",
+        description:
+            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+        ingredients:
+            "Blueberries, sugar, flour, lemon juice, and butter.",
+        fact:
+            "Blueberries give this pie its beautiful deep purple-blue filling!"
+    },
+
+    lemon: {
+        name: "Lemon Meringue Pie",
+        emoji: "🍋",
+        description:
+            "Lemon meringue pie is a sweet and tangy dessert with a creamy lemon filling and fluffy toasted meringue.",
+        ingredients:
+            "Lemons, sugar, eggs, butter, cornstarch, and pie crust.",
+        fact:
+            "Meringue is made by whipping egg whites and sugar until fluffy!"
+    },
+
+    cherry: {
+        name: "Cherry Pie",
+        emoji: "🍒",
+        description:
+            "Cherry pie is a classic fruit dessert filled with sweet and tart cherries inside a flaky golden crust.",
+        ingredients:
+            "Cherries, sugar, flour, lemon juice, butter, and pie crust.",
+        fact:
+            "Cherry pie is a popular dessert for summer celebrations!"
+    },
+
+    banana: {
+        name: "Banana Cream Pie",
+        emoji: "🍌",
+        description:
+            "Banana cream pie is a delicious dessert filled with fresh bananas, creamy custard, and whipped cream.",
+        ingredients:
+            "Bananas, milk, sugar, eggs, vanilla, whipped cream, and pie crust.",
+        fact:
+            "Banana cream pie is especially popular in American diners!"
+    },
+
+    pumpkin: {
+        name: "Pumpkin Pie",
+        emoji: "🎃",
+        description:
+            "Pumpkin pie is a traditional dessert made with smooth pumpkin filling and warm autumn spices.",
+        ingredients:
+            "Pumpkin puree, eggs, evaporated milk, sugar, cinnamon, nutmeg, and pie crust.",
+        fact:
+            "Pumpkin pie is a traditional Thanksgiving dessert!"
+    }
+};
+
+
+
 // OTHER WEBSITE PAGES
 
 const pages = {
