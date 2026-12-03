@@ -84,19 +84,220 @@ const pies = {
 
 const pages = {
 
-    quiz: {
-        title: "What Pie Are You?",
-        content: `
-            <p>Take our fun pie personality quiz!</p>
-            <p>Choose your favorite flavor:</p>
+    
+quiz: {
+    title: "What Pie Are You?",
+    content: `
+        <div id="pie-quiz">
+            <h2>🥧 What Pie Are You?</h2>
+            <p>Answer these fun questions to discover your pie personality!</p>
 
-            <button onclick="showResult('apple')">Sweet and classic</button>
-            <button onclick="showResult('keylime')">Sweet and tangy</button>
-            <button onclick="showResult('blueberry')">Fruity and fresh</button>
+            <div id="quiz-question"></div>
 
-            <div id="quiz-result"></div>
-        `
+            <div id="quiz-buttons">
+                <button onclick="nextQuestion()">Next</button>
+            </div>
+
+            <p id="quiz-progress"></p>
+        </div>
+    `
+},
+
+const quizQuestions = [
+    {
+        question: "1. What is your ideal weekend?",
+        answers: [
+            { text: "Relaxing at home with a good book", pie: "apple" },
+            { text: "Going somewhere sunny and tropical", pie: "keylime" },
+            { text: "Exploring somewhere outdoors", pie: "blueberry" },
+            { text: "Baking something delicious", pie: "cherry" }
+        ]
     },
+
+    {
+        question: "2. Which word describes your personality?",
+        answers: [
+            { text: "Classic and dependable", pie: "apple" },
+            { text: "Adventurous and energetic", pie: "keylime" },
+            { text: "Creative and cheerful", pie: "blueberry" },
+            { text: "Sweet and caring", pie: "banana" }
+        ]
+    },
+
+    {
+        question: "3. Choose your favorite season!",
+        answers: [
+            { text: "Fall", pie: "pumpkin" },
+            { text: "Summer", pie: "keylime" },
+            { text: "Spring", pie: "cherry" },
+            { text: "Winter", pie: "apple" }
+        ]
+    },
+
+    {
+        question: "4. Pick a dessert topping!",
+        answers: [
+            { text: "Whipped cream", pie: "banana" },
+            { text: "Cinnamon and sugar", pie: "apple" },
+            { text: "Fresh fruit", pie: "blueberry" },
+            { text: "Toasted meringue", pie: "lemon" }
+        ]
+    },
+
+    {
+        question: "5. What sounds most appealing?",
+        answers: [
+            { text: "A cozy night with friends", pie: "pumpkin" },
+            { text: "A beach day in the sunshine", pie: "keylime" },
+            { text: "A picnic in a flower garden", pie: "cherry" },
+            { text: "A fun day baking treats", pie: "banana" }
+        ]
+    }
+];
+
+let currentQuestion = 0;
+let selectedAnswers = [];
+let selectedAnswer = null;
+
+
+// DISPLAY THE CURRENT QUESTION
+
+function displayQuestion() {
+    const questionArea = document.getElementById("quiz-question");
+    const progress = document.getElementById("quiz-progress");
+    const buttons = document.getElementById("quiz-buttons");
+
+    if (!questionArea) return;
+
+    const question = quizQuestions[currentQuestion];
+
+    questionArea.innerHTML = `
+        <h3>${question.question}</h3>
+
+        <div class="quiz-answers">
+            ${question.answers.map((answer, index) => `
+                <button
+                    class="answer-button"
+                    onclick="selectAnswer(${index})"
+                    id="answer-${index}">
+                    ${answer.text}
+                </button>
+            `).join("")}
+        </div>
+    `;
+
+    progress.textContent =
+        `Question ${currentQuestion + 1} of ${quizQuestions.length}`;
+
+    buttons.innerHTML = `
+        <button onclick="previousQuestion()"
+            ${currentQuestion === 0 ? "disabled" : ""}>
+            Back
+        </button>
+
+        <button onclick="nextQuestion()">
+            ${currentQuestion === quizQuestions.length - 1
+                ? "See My Result!"
+                : "Next"}
+        </button>
+    `;
+
+    selectedAnswer = selectedAnswers[currentQuestion] ?? null;
+
+    if (selectedAnswer !== null) {
+        document.getElementById(`answer-${selectedAnswer}`)
+            ?.classList.add("selected");
+    }
+}
+
+
+// SELECT AN ANSWER
+
+function selectAnswer(index) {
+    selectedAnswer = index;
+    selectedAnswers[currentQuestion] = index;
+
+    document.querySelectorAll(".answer-button")
+        .forEach(button => button.classList.remove("selected"));
+
+    document.getElementById(`answer-${index}`)
+        ?.classList.add("selected");
+}
+
+
+// GO TO THE NEXT QUESTION
+
+function nextQuestion() {
+    if (selectedAnswer === null) {
+        alert("Please select an answer first!");
+        return;
+    }
+
+    if (currentQuestion < quizQuestions.length - 1) {
+        currentQuestion++;
+        displayQuestion();
+    } else {
+        showFinalResult();
+    }
+}
+
+
+// GO BACK TO THE PREVIOUS QUESTION
+
+function previousQuestion() {
+    if (currentQuestion > 0) {
+        currentQuestion--;
+        displayQuestion();
+    }
+}
+
+
+// CALCULATE AND DISPLAY THE FINAL RESULT
+
+function showFinalResult() {
+    const scores = {};
+
+    selectedAnswers.forEach((answerIndex, questionIndex) => {
+        const pieType =
+            quizQuestions[questionIndex].answers[answerIndex].pie;
+
+        scores[pieType] = (scores[pieType] || 0) + 1;
+    });
+
+    const winningPie = Object.keys(scores).reduce((a, b) =>
+        scores[a] >= scores[b] ? a : b
+    );
+
+    const pie = pies[winningPie];
+
+    document.getElementById("pie-quiz").innerHTML = `
+        <h2>🎉 Your Pie Personality Is...</h2>
+
+        <h1>${pie.emoji} ${pie.name}!</h1>
+
+        <p>${pie.description}</p>
+
+        <h3>Ingredients</h3>
+        <p>${pie.ingredients}</p>
+
+        <h3>🥧 Fun Fact!</h3>
+        <p>${pie.fact}</p>
+
+        <button onclick="restartQuiz()">Take the Quiz Again</button>
+    `;
+}
+
+
+// RESTART THE QUIZ
+
+function restartQuiz() {
+    currentQuestion = 0;
+    selectedAnswers = [];
+    selectedAnswer = null;
+
+    displayQuestion();
+}
+
 
     recipes: {
         title: "Five Star Recipes",
@@ -381,18 +582,6 @@ backButton.addEventListener("click", () => {
 });
 
 
-// QUIZ RESULT
-
-function showResult(fruit) {
-
-    const pie = pies[fruit];
-
-    document.getElementById("quiz-result").innerHTML = `
-        <h3>Your pie personality is ${pie.name} ${pie.emoji}!</h3>
-        <p>${pie.description}</p>
-    `;
-
-}
 
 
 
