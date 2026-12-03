@@ -182,7 +182,7 @@ const pages = {
   
     `
 },
- `
+ 
     history: {
         title: "History of Pies",
         content: `
