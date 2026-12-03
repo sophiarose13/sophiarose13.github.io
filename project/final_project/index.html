@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pie Emporium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="website">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <nav>
+                <a href="?page=quiz">What Pie Are You? Quiz</a>
+                <a href="?page=recipes">Five Star Recipes</a>
+                <a href="?page=literature">Pie-Based Literature</a>
+                <a href="?page=facts">Fun Facts</a>
+                <a href="?page=famous">Famous Pies</a>
+                <a href="?page=history">History of Pies</a>
+            </nav>
+
+            <a href="?page=contact" class="contact-link">
+                Contact Us!
+            </a>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header>
+                <h1>HOME</h1>
+                <p>Welcome to the Pie Emporium!</p>
+            </header>
+
+            <section id="home-page">
+
+                <h2>Explore Pies</h2>
+
+                <div class="pie-container">
+
+                    <button class="pie-button" data-fruit="apple">
+                        <span class="fruit-picture">🍎</span>
+                        <span>Apple</span>
+                    </button>
+
+                    <button class="pie-button" data-fruit="keylime">
+                        <span class="fruit-picture">🍋‍🟩</span>
+                        <span>Key Lime</span>
+                    </button>
+
+                    <button class="pie-button" data-fruit="blueberry">
+                        <span class="fruit-picture">🫐</span>
+                        <span>Blueberry</span>
+                    </button>
+
+                     <button class="pie-button" data-fruit="lemon">
+                        <span class="fruit-picture">🍋</span>
+                        <span>Lemon Meringue</span>
+                    </button>
+
+                     <button class="pie-button" data-fruit="cherry">
+                        <span class="fruit-picture">🍒</span>
+                        <span>Cherry</span>
+                    </button>
+
+                     <button class="pie-button" data-fruit="banana">
+                        <span class="fruit-picture">🍌</span>
+                        <span>Banana Cream</span>
+                    </button>
+
+                     <button class="pie-button" data-fruit="pumpkin">
+                        <span class="fruit-picture">🎃</span>
+                        <span>Pumpkin</span>
+                    </button>
+
+                </div>
+
+                
+
+                <section class="upload-section">
+                    <h2>Upload your pie pictures here!</h2>
+                    <input type="file" id="pie-upload" accept="image/*">
+                    <div id="image-preview"></div>
+                </section>
+
+            </section>
+
+            <!-- DYNAMIC PAGE CONTENT -->
+            <section id="page-content" class="hidden">
+                <button id="back-button">← Back to Home</button>
+                <div id="page-details"></div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
