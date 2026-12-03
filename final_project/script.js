@@ -35,56 +35,55 @@ const pies = {
     },
 
     lemon: {
-        name: "Lemon Meringue",
+        name: "Lemon Meringue Pie",
         emoji: "🍋",
         description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+            "Lemon meringue pie is a sweet and tangy dessert with a creamy lemon filling and fluffy toasted meringue.",
         ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
+            "Lemons, sugar, eggs, butter, cornstarch, and pie crust.",
         fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
+            "Meringue is made by whipping egg whites and sugar until fluffy!"
     },
 
-cherry: {
-        name: "Cherry",
+    cherry: {
+        name: "Cherry Pie",
         emoji: "🍒",
         description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+            "Cherry pie is a classic fruit dessert filled with sweet and tart cherries inside a flaky golden crust.",
         ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
+            "Cherries, sugar, flour, lemon juice, butter, and pie crust.",
         fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
+            "Cherry pie is a popular dessert for summer celebrations!"
     },
 
     banana: {
-        name: "Banana Cream",
+        name: "Banana Cream Pie",
         emoji: "🍌",
         description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+            "Banana cream pie is a delicious dessert filled with fresh bananas, creamy custard, and whipped cream.",
         ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
+            "Bananas, milk, sugar, eggs, vanilla, whipped cream, and pie crust.",
         fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
+            "Banana cream pie is especially popular in American diners!"
     },
 
     pumpkin: {
         name: "Pumpkin Pie",
         emoji: "🎃",
         description:
-            "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
+            "Pumpkin pie is a traditional dessert made with smooth pumpkin filling and warm autumn spices.",
         ingredients:
-            "Blueberries, sugar, flour, lemon juice, and butter.",
+            "Pumpkin puree, eggs, evaporated milk, sugar, cinnamon, nutmeg, and pie crust.",
         fact:
-            "Blueberries give this pie its beautiful deep purple-blue filling!"
-    },
-
-
+            "Pumpkin pie is a traditional Thanksgiving dessert!"
+    }
 };
 
 
 // OTHER WEBSITE PAGES
 
 const pages = {
+
     quiz: {
         title: "What Pie Are You?",
         content: `
@@ -105,29 +104,31 @@ const pages = {
             <p>Welcome to our collection of delicious pie recipes!</p>
 
             <h3>⭐ Apple Pie</h3>
-           <p>
-  <a href="https://natashaskitchen.com/apple-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Natasha's Kitchen
-  </a>
-</p>
+            <p>
+                <a href="https://natashaskitchen.com/apple-pie-recipe/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Natasha's Kitchen
+                </a>
+            </p>
 
             <h3>⭐ Key Lime Pie</h3>
-           <a href="https://www.momontimeout.com/best-key-lime-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Mom on Timeout
-  </a>
-</p>
+            <p>
+                <a href="https://www.momontimeout.com/best-key-lime-pie-recipe/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Mom on Timeout
+                </a>
+            </p>
 
             <h3>⭐ Blueberry Pie</h3>
-             <a href="https://www.inspiredtaste.net/23159/homemade-blueberry-pie-recipe/"
-     target="_blank"
-     rel="noopener noreferrer">
-   Inspired Taste
-  </a>
-</p>
+            <p>
+                <a href="https://www.inspiredtaste.net/23159/homemade-blueberry-pie-recipe/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Inspired Taste
+                </a>
+            </p>
         `
     },
 
@@ -137,32 +138,45 @@ const pages = {
             <p>Explore books, poems, and stories inspired by pies!</p>
 
             <h3>Novels</h3>
-             <a href="https://www.goodreads.com/book/show/4667024-the-help"
-     target="_blank"
-     rel="noopener noreferrer">
-     The Help
-     </a>
-</p>
-           <p>Kathryn Stockett creates three extraordinary women whose determination to start a movement
-            of their own forever changes a town, and the way women, mothers, daughters, caregivers, 
-            friends, view one another. A deeply moving novel filled with poignancy, humor, and hope,
-             The Help is a timeless and universal story about the lines we abide by, and the ones we don't.</p>
 
-    
+            <p>
+                <a href="https://www.goodreads.com/book/show/4667024-the-help"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    The Help
+                </a>
+            </p>
+
+            <p>
+                "Kathryn Stockett creates three extraordinary women whose
+                determination to start a movement of their own forever
+                changes a town, and the way women, mothers, daughters,
+                caregivers, and friends view one another. A deeply moving
+                novel filled with poignancy, humor, and hope, The Help is
+                a timeless and universal story about the lines we abide by,
+                and the ones we don't."
+            </p>
+        `
     },
 
-    
-        facts: {
+    facts: {
         title: "Fun Facts About Pies",
         content: `
-          
-               
-         `
+            <h3>🥧 Fun Pie Facts</h3>
+
+            <p>Apple pie is one of America's most recognizable desserts.</p>
+
+            <p>Key Lime Pie is the official state pie of Florida.</p>
+
+            <p>Pumpkin pie is a traditional Thanksgiving dessert.</p>
+
+            <p>Pies can be sweet or savory!</p>
+        `
     },
 
     famous: {
         title: "Famous Pies",
-        content: 
+        content: `
             <p>Some of the world's most famous pies include:</p>
 
             <h3>Apple Pie</h3>
@@ -179,18 +193,21 @@ const pages = {
         `
     },
 
-
- 
-
     history: {
         title: "History of Pies",
-        content: `...`
+        content: `
+            <p>Explore the history of pies and how they became
+            one of the world's favorite desserts!</p>
+        `
     },
+
     apple: {
         title: "Apple Pie",
-        content: `...`
-    }
-},
+        content: `
+            <h3>🍎 Apple Pie</h3>
+            <p>Learn more about this classic dessert!</p>
+        `
+    },
 
     contact: {
         title: "Contact Us!",
@@ -219,7 +236,10 @@ const pages = {
 
             <p id="contact-result"></p>
         `
-    };
+    }
+
+};
+
 
 
 // GET WEBSITE ELEMENTS
