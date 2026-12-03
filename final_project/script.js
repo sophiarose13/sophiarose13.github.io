@@ -400,7 +400,7 @@ function restartQuiz() {
                 </p>
 
         `
-    },
+    }
 
     facts: {
         title: "Fun Facts About Pies",
@@ -415,7 +415,7 @@ function restartQuiz() {
 
             <p>Pies can be sweet or savory!</p>
         `
-    },
+    }
 
     famous: {
         title: "Famous Pies",
@@ -434,7 +434,7 @@ function restartQuiz() {
             <h3>Pecan Pie</h3>
             <p>A sweet pie filled with pecans and a rich filling.</p>
         `
-    },
+    }
 
     history: {
         title: "History of Pies",
@@ -442,7 +442,7 @@ function restartQuiz() {
             <p>Explore the history of pies and how they became
             one of the world's favorite desserts!</p>
         `
-    },
+    }
 
 
     contact: {
