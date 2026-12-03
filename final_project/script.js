@@ -245,13 +245,6 @@ const pages = {
         `
     },
 
-    apple: {
-        title: "Apple Pie",
-        content: `
-            <h3>🍎 Apple Pie</h3>
-            <p>Learn more about this classic dessert!</p>
-        `
-    },
 
     contact: {
         title: "Contact Us!",
