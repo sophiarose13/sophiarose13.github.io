@@ -395,32 +395,6 @@ function showResult(fruit) {
 }
 
 
-// IMAGE UPLOAD PREVIEW
-
-const upload = document.getElementById("pie-upload");
-
-upload.addEventListener("change", function() {
-
-    const file = this.files[0];
-
-    if (file) {
-
-        const reader = new FileReader();
-
-        reader.onload = function(event) {
-
-            document.getElementById("image-preview").innerHTML = `
-                <img src="${event.target.result}" alt="Uploaded pie">
-            `;
-
-        };
-
-        reader.readAsDataURL(file);
-
-    }
-
-});
-
 
 // CONTACT FORM
 
