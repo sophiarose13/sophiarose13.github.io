@@ -82,9 +82,7 @@ const pies = {
 
 // OTHER WEBSITE PAGES
 
-const pages = {
-
-    
+const pages = { 
 quiz: {
     title: "What Pie Are You?",
     content: `
@@ -100,8 +98,8 @@ quiz: {
 
             <p id="quiz-progress"></p>
         </div>
-    `
-},
+    ` },
+};
 
 const quizQuestions = [
     {
