@@ -437,3 +437,27 @@ button,
 .answer-button {
     color: #ffffff;
 }
+
+/* Same Brown Color for Non-Header Text Across All Pages */
+body,
+#home-page,
+#page-content,
+#page-details,
+.pie-description,
+#pie-quiz,
+#pie-quiz p,
+#quiz-progress,
+.sidebar,
+.sidebar p,
+.sidebar li,
+#home-page p,
+#page-content p,
+#page-details p,
+.pie-description p,
+li,
+label,
+input,
+textarea {
+    color: #5c3a1e;
+}
+
