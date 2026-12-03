@@ -390,3 +390,50 @@ h2 {
     background-color: #1b4320;
     border-color: #143318;
 }
+/* Main Text Color Across All Pages */
+body,
+#home-page,
+#page-content,
+#page-details,
+.pie-description,
+#pie-quiz,
+#pie-quiz p,
+#quiz-progress,
+.sidebar,
+.sidebar p,
+.sidebar li,
+#home-page p,
+#page-content p,
+#page-details p,
+.pie-description p,
+label,
+input,
+textarea {
+    color: #2c241b;
+}
+
+/* Headings & Links */
+h1,
+h2,
+h3,
+h4 {
+    color: #5c3a1e;
+}
+
+a,
+.sidebar a {
+    color: #2e7d32;
+}
+
+a:hover,
+.sidebar a:hover {
+    color: #1b4320;
+}
+
+/* Keep green buttons readable with white text */
+button,
+#pie-quiz button,
+#quiz-buttons button,
+.answer-button {
+    color: #ffffff;
+}
