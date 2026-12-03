@@ -9,7 +9,7 @@ body {
     margin: 0;
     padding: 30px;
     background-color: #906536;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: #806b5d;
 }
 
@@ -437,7 +437,6 @@ button,
 .answer-button {
     color: #ffffff;
 }
-
 /* Same Brown Color for Non-Header Text Across All Pages */
 body,
 #home-page,
@@ -459,5 +458,13 @@ label,
 input,
 textarea {
     color: #5c3a1e;
+}
+
+/* Keep green buttons readable with white text */
+button,
+#pie-quiz button,
+#quiz-buttons button,
+.answer-button {
+    color: #ffffff;
 }
 
