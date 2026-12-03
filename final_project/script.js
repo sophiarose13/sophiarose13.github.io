@@ -329,7 +329,7 @@ function restartQuiz() {
                 </a>
             </p>
         `
-    },
+    }
 
     literature: {
         title: "Pie-Based Literature",
