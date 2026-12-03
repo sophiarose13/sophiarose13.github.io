@@ -222,8 +222,7 @@ const pages = {
 
             <p id="contact-result"></p>
         `
-    }
-};
+    };
 
 
 // GET WEBSITE ELEMENTS
