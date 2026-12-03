@@ -8,8 +8,8 @@
 body {
     margin: 0;
     padding: 30px;
-    background-color: #b7b4a8;
-    font-family: "Comic Sans MS", "Segoe Print", cursive;
+    background-color: #906536;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
     color: #806b5d;
 }
 
@@ -270,4 +270,123 @@ h2 {
     .more-pies {
         display: none;
     }
+}
+/* Quiz Buttons */
+#quiz-buttons button,
+.answer-button {
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: 2px solid #2e7d32;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#quiz-buttons button:hover:not(:disabled),
+.answer-button:hover {
+    background-color: #256628;
+    border-color: #256628;
+}
+
+/* Darkened state for the selected answer or clicked/active button */
+.answer-button.selected,
+.answer-button:active,
+#quiz-buttons button:active:not(:disabled) {
+    background-color: #1b4320;
+    border-color: #143318;
+}
+
+#quiz-buttons button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+/* Stack answer buttons in a clean vertical column */
+.quiz-answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 16px 0 20px;
+}
+
+.quiz-answers .answer-button {
+    width: 100%;
+    text-align: left;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: 2px solid #2e7d32;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.quiz-answers .answer-button:hover {
+    background-color: #256628;
+    border-color: #256628;
+}
+
+.quiz-answers .answer-button.selected,
+.quiz-answers .answer-button:active {
+    background-color: #1b4320;
+    border-color: #143318;
+}
+/* Quiz Result Screen */
+#pie-quiz .quiz-result,
+#pie-quiz > h2:first-child {
+    text-align: center;
+}
+
+#pie-quiz h1 {
+    font-size: 2.25rem;
+    margin: 12px 0 16px;
+    text-align: center;
+    line-height: 1.25;
+}
+
+#pie-quiz .big-emoji,
+#pie-quiz h1 span.emoji {
+    display: block;
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+#pie-quiz h3 {
+    margin: 20px 0 6px;
+}
+
+#pie-quiz p {
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+/* Restart Button */
+#pie-quiz button[onclick*="restartQuiz"],
+#pie-quiz .restart-button {
+    display: inline-block;
+    margin-top: 16px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: 2px solid #2e7d32;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#pie-quiz button[onclick*="restartQuiz"]:hover,
+#pie-quiz .restart-button:hover {
+    background-color: #256628;
+    border-color: #256628;
+}
+
+#pie-quiz button[onclick*="restartQuiz"]:active,
+#pie-quiz .restart-button:active {
+    background-color: #1b4320;
+    border-color: #143318;
 }
