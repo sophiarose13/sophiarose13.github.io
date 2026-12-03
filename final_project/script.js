@@ -1,3 +1,5 @@
+// PIE INFORMATION
+
 const pies = {
     apple: {
         name: "Apple Pie",
@@ -78,6 +80,190 @@ const pies = {
 };
 
 
+// QUIZ DATA & STATE
+
+const quizQuestions = [
+    {
+        question: "1. What is your ideal weekend?",
+        answers: [
+            { text: "Relaxing at home with a good book", pie: "apple" },
+            { text: "Going somewhere sunny and tropical", pie: "keylime" },
+            { text: "Exploring somewhere outdoors", pie: "blueberry" },
+            { text: "Baking something delicious", pie: "cherry" }
+        ]
+    },
+    {
+        question: "2. Which word describes your personality?",
+        answers: [
+            { text: "Classic and dependable", pie: "apple" },
+            { text: "Adventurous and energetic", pie: "keylime" },
+            { text: "Creative and cheerful", pie: "blueberry" },
+            { text: "Sweet and caring", pie: "banana" }
+        ]
+    },
+    {
+        question: "3. Choose your favorite season!",
+        answers: [
+            { text: "Fall", pie: "pumpkin" },
+            { text: "Summer", pie: "keylime" },
+            { text: "Spring", pie: "cherry" },
+            { text: "Winter", pie: "apple" }
+        ]
+    },
+    {
+        question: "4. Pick a dessert topping!",
+        answers: [
+            { text: "Whipped cream", pie: "banana" },
+            { text: "Cinnamon and sugar", pie: "apple" },
+            { text: "Fresh fruit", pie: "blueberry" },
+            { text: "Toasted meringue", pie: "lemon" }
+        ]
+    },
+    {
+        question: "5. What sounds most appealing?",
+        answers: [
+            { text: "A cozy night with friends", pie: "pumpkin" },
+            { text: "A beach day in the sunshine", pie: "keylime" },
+            { text: "A picnic in a flower garden", pie: "cherry" },
+            { text: "A fun day baking treats", pie: "banana" }
+        ]
+    }
+];
+
+let currentQuestion = 0;
+let selectedAnswers = [];
+let selectedAnswer = null;
+
+
+// QUIZ FUNCTIONS
+
+function displayQuestion() {
+    const questionArea = document.getElementById("quiz-question");
+    const progress = document.getElementById("quiz-progress");
+    const buttons = document.getElementById("quiz-buttons");
+
+    if (!questionArea || !progress || !buttons) return;
+
+    const question = quizQuestions[currentQuestion];
+
+    questionArea.innerHTML = `
+        <h3>${question.question}</h3>
+        <div class="quiz-answers">
+            ${question.answers.map((answer, index) => `
+                <button
+                    type="button"
+                    class="answer-button"
+                    onclick="selectAnswer(${index})"
+                    id="answer-${index}">
+                    ${answer.text}
+                </button>
+            `).join("")}
+        </div>
+    `;
+
+    progress.textContent =
+        `Question ${currentQuestion + 1} of ${quizQuestions.length}`;
+
+    buttons.innerHTML = `
+        <button type="button" onclick="previousQuestion()"
+            ${currentQuestion === 0 ? "disabled" : ""}>
+            Back
+        </button>
+
+        <button type="button" onclick="nextQuestion()">
+            ${currentQuestion === quizQuestions.length - 1
+                ? "See My Result!"
+                : "Next"}
+        </button>
+    `;
+
+    selectedAnswer = selectedAnswers[currentQuestion] ?? null;
+
+    if (selectedAnswer !== null) {
+        document.getElementById(`answer-${selectedAnswer}`)
+            ?.classList.add("selected");
+    }
+}
+
+function selectAnswer(index) {
+    selectedAnswer = index;
+    selectedAnswers[currentQuestion] = index;
+
+    document.querySelectorAll(".answer-button")
+        .forEach(button => button.classList.remove("selected"));
+
+    document.getElementById(`answer-${index}`)
+        ?.classList.add("selected");
+}
+
+function nextQuestion() {
+    if (selectedAnswer === null) {
+        alert("Please select an answer first!");
+        return;
+    }
+
+    if (currentQuestion < quizQuestions.length - 1) {
+        currentQuestion++;
+        displayQuestion();
+    } else {
+        showFinalResult();
+    }
+}
+
+function previousQuestion() {
+    if (currentQuestion > 0) {
+        currentQuestion--;
+        displayQuestion();
+    }
+}
+
+function showFinalResult() {
+    const scores = {};
+
+    selectedAnswers.forEach((answerIndex, questionIndex) => {
+        const pieType =
+            quizQuestions[questionIndex].answers[answerIndex].pie;
+
+        scores[pieType] = (scores[pieType] || 0) + 1;
+    });
+
+    const winningPie = Object.keys(scores).reduce((a, b) =>
+        scores[a] >= scores[b] ? a : b
+    );
+
+    const pie = pies[winningPie];
+
+    document.getElementById("pie-quiz").innerHTML = `
+        <h2>🎉 Your Pie Personality Is...</h2>
+
+        <h1>${pie.emoji} ${pie.name}!</h1>
+
+        <p>${pie.description}</p>
+
+        <h3>Ingredients</h3>
+        <p>${pie.ingredients}</p>
+
+        <h3>🥧 Fun Fact!</h3>
+        <p>${pie.fact}</p>
+
+        <button type="button" onclick="restartQuiz()">Take the Quiz Again</button>
+    `;
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    selectedAnswers = [];
+    selectedAnswer = null;
+
+    // Restore quiz container structure if replaced by results
+    const quizContainer = document.getElementById("pie-quiz");
+    if (quizContainer && !document.getElementById("quiz-question")) {
+        quizContainer.innerHTML = pages.quiz.content.match(/<div id="pie-quiz">([\s\S]*)<\/div>/)[1];
+    }
+
+    displayQuestion();
+}
+
 
 // OTHER WEBSITE PAGES
 
@@ -92,7 +278,7 @@ const pages = {
                 <div id="quiz-question"></div>
 
                 <div id="quiz-buttons">
-                    <button onclick="nextQuestion()">Next</button>
+                    <button type="button" onclick="nextQuestion()">Next</button>
                 </div>
 
                 <p id="quiz-progress"></p>
@@ -161,7 +347,7 @@ const pages = {
 
             <h3>⭐ Pumpkin Pie</h3>
             <p>
-                <a href="https://www.inspiredtaste.net/23159/homemade-blueberry-pie-recipe/"
+                <a href="https://www.inspiredtaste.net/24026/pumpkin-pie-recipe/"
                    target="_blank"
                    rel="noopener noreferrer">
                     Inspired Taste
@@ -313,7 +499,6 @@ const pages = {
 };
 
 
-
 // GET WEBSITE ELEMENTS
 
 const homePage = document.getElementById("home-page");
@@ -325,12 +510,17 @@ const backButton = document.getElementById("back-button");
 // DISPLAY A PAGE
 
 function showPage(pageName) {
+    if (!homePage || !pageContent || !pageDetails) return;
 
-    if (pageName === "home" || !pageName) {
+    if (!pageName || pageName === "home") {
         homePage.classList.remove("hidden");
         pageContent.classList.add("hidden");
+        pageDetails.innerHTML = "";
         return;
     }
+
+    homePage.classList.add("hidden");
+    pageContent.classList.remove("hidden");
 
     // Fruit pie pages
     if (pies[pageName]) {
@@ -350,154 +540,82 @@ function showPage(pageName) {
                 <p>${pie.fact}</p>
             </div>
         `;
+        return;
     }
 
-    // Sidebar pages
-    else if (pages[pageName]) {
+    // Sidebar / standalone pages (including quiz)
+    if (pages[pageName]) {
         const page = pages[pageName];
 
         pageDetails.innerHTML = `
             <h2>${page.title}</h2>
             ${page.content}
         `;
+
+        if (pageName === "quiz") {
+            currentQuestion = 0;
+            selectedAnswers = [];
+            selectedAnswer = null;
+            displayQuestion();
+        }
+        return;
     }
 
-    else {
-        pageDetails.innerHTML = `
-            <h2>Page Not Found</h2>
-            <p>Sorry! We couldn't find that page.</p>
-        `;
-    }
-
-    homePage.classList.add("hidden");
-    pageContent.classList.remove("hidden");
+    pageDetails.innerHTML = `
+        <h2>Page Not Found</h2>
+        <p>Sorry! We couldn't find that page.</p>
+    `;
 }
 
 
 // FRUIT BUTTONS
 
 document.querySelectorAll(".pie-button").forEach(button => {
-
     button.addEventListener("click", () => {
-
         const fruit = button.dataset.fruit;
-
-        window.location.href = "?page=" + fruit;
-
+        window.location.href = "?page=" + encodeURIComponent(fruit);
     });
-
 });
 
 
 // SIDEBAR NAVIGATION
 
 document.querySelectorAll(".sidebar a").forEach(link => {
-
     link.addEventListener("click", function(event) {
-
         event.preventDefault();
-
         const url = new URL(this.href);
-        const page = url.searchParams.get("page");
-
-        window.location.href = "?page=" + page;
-
+        const page = url.searchParams.get("page") || "home";
+        window.location.href = "?page=" + encodeURIComponent(page);
     });
-
 });
 
 
 // BACK BUTTON
 
-backButton.addEventListener("click", () => {
-
-    window.location.href = "index.html";
-
-});
-
-
-
+if (backButton) {
+    backButton.addEventListener("click", () => {
+        window.location.href = "?page=home";
+    });
+}
 
 
 // CONTACT FORM
 
 document.addEventListener("submit", function(event) {
-
     if (event.target.id === "contact-form") {
-
         event.preventDefault();
 
         document.getElementById("contact-result").textContent =
             "Thank you for contacting the Pie Emporium!";
 
         event.target.reset();
-
     }
-
 });
 
 
 // LOAD THE CORRECT PAGE FROM THE URL
 
 const params = new URLSearchParams(window.location.search);
-
 const currentPage = params.get("page") || "home";
 
 showPage(currentPage);
-
-
-// DISPLAY A PAGE
-
-function showPage(pageName) {
-    if (pageName === "home" || !pageName) {
-        homePage.classList.remove("hidden");
-        pageContent.classList.add("hidden");
-        return;
-    }
-
-    // Fruit pie pages
-    if (pies[pageName]) {
-        const pie = pies[pageName];
-
-        pageDetails.innerHTML = `
-            <div class="pie-description">
-                <div class="big-fruit">${pie.emoji}</div>
-                <h2>${pie.name}</h2>
-
-                <p>${pie.description}</p>
-
-                <h3>Ingredients</h3>
-                <p>${pie.ingredients}</p>
-
-                <h3>Fun Fact</h3>
-                <p>${pie.fact}</p>
-            </div>
-        `;
-    }
-
-    // Sidebar pages
-    else if (pages[pageName]) {
-        const page = pages[pageName];
-
-        pageDetails.innerHTML = `
-            <h2>${page.title}</h2>
-            ${page.content}
-        `;
-
-        // Render the first question if opening the quiz
-        if (pageName === "quiz") {
-            displayQuestion();
-        }
-    }
-
-    else {
-        pageDetails.innerHTML = `
-            <h2>Page Not Found</h2>
-            <p>Sorry! We couldn't find that page.</p>
-        `;
-    }
-
-    homePage.classList.add("hidden");
-    pageContent.classList.remove("hidden");
-}
-
