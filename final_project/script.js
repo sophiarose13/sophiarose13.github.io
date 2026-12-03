@@ -333,7 +333,7 @@ function restartQuiz() {
 
     literature: {
         title: "Pie-Based Literature",
-        content: `
+        content `
             <p>Explore books, poems, and stories inspired by pies!</p>
 
             <h3>Novels</h3>
