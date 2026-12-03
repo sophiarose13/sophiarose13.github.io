@@ -157,12 +157,12 @@ const pages = {
         content: `
           
                
-        `
+         `
     },
 
     famous: {
         title: "Famous Pies",
-        content: `
+        content: 
             <p>Some of the world's most famous pies include:</p>
 
             <h3>Apple Pie</h3>
@@ -182,6 +182,7 @@ const pages = {
   
     `
 },
+ `
     history: {
         title: "History of Pies",
         content: `
