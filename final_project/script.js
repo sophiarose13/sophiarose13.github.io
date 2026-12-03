@@ -179,12 +179,9 @@ const pages = {
         `
     },
 
-  
-    
-},
+
  
-    
-    const pages = {
+
     history: {
         title: "History of Pies",
         content: `...`
@@ -193,7 +190,7 @@ const pages = {
         title: "Apple Pie",
         content: `...`
     }
-};
+},
 
     contact: {
         title: "Contact Us!",
