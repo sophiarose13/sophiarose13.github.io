@@ -435,7 +435,7 @@ const pages = {
     famous: {
         title: "Famous Pies",
         content: `
-           <h3>Little Jack Horner<h3>
+           <h3>Little Jack Horner</h3>
            <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:<p>
            <p>Little Jack Horner<p>
            <p>Sat in the corner,<p>
