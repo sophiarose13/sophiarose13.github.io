@@ -436,13 +436,19 @@ const pages = {
         title: "Famous Pies",
         content: `
            <h3>Little Jack Horner</h3>
-           <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:<p>
-           <p>Little Jack Horner<p>
+           <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:/<p>
+           <p>Little Jack Horner</p>
            <p>Sat in the corner,<p>
-          <p> Eating a Christmas pie;<p>
-          <p> He put in his thumb,
-          <p> And pulled out a plum,<p>
-          <p> And said, "What a good boy am I!"<p>
+          <p> Eating a Christmas pie;</p>
+          <p> He put in his thumb, </p>
+          <p> And pulled out a plum,</p>
+          <p> And said, "What a good boy am I!"</p>
+
+          <h3>Guinness World Records</h3>
+          <p> The Guinness World Records has several cattegories for largest pies. </p>
+          <p>Largest Fruit Pie: A cherry pie baked by the Oliver Rotary Club in British Columbia in 1990. It weighed 37,721 pounds and was 20 feet across.</p>
+          <p>Largest Meat Pie: Made by 17 catering students with 5,500 kg of beef and 1,400 kg of ox kidney in Somerset, UK in April 1998. It ended up weighing 23,237 pounds. </p>
+          <p>Largest Potato Pie: Made in Callao, Peru, in July 2004, this pie weighed 11,858.</p>
         `
     },
 
