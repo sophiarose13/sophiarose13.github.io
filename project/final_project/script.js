@@ -445,18 +445,23 @@ const pages = {
           <p> And said, "What a good boy am I!"</p>
 
           <h3>Guinness World Records</h3>
-          <p> The Guinness World Records has several cattegories for largest pies. </p>
+          <p> The Guinness World Records has several categories for largest pies. </p>
           <p>Largest Fruit Pie: A cherry pie baked by the Oliver Rotary Club in British Columbia in 1990. It weighed 37,721 pounds and was 20 feet across.</p>
           <p>Largest Meat Pie: Made by 17 catering students with 5,500 kg of beef and 1,400 kg of ox kidney in Somerset, UK in April 1998. It ended up weighing 23,237 pounds. </p>
-          <p>Largest Potato Pie: Made in Callao, Peru, in July 2004, this pie weighed 11,858.</p>
+          <p>Largest Potato Pie: Made in Callao, Peru, in July 2004, this pie weighed 11,858 lbs.</p>
         `
     },
 
     history: {
         title: "History of Pies",
         content: `
-            <p>Explore the history of pies and how they became
-            one of the world's favorite desserts!</p>
+            <h3>A Brief History of Pies</h3>
+            <p>The earliest record of pies were found on a Sumerian tablet sometime before 2000 BC, as well as on the walls of the tomb
+            of Pharaoh Ramesses II, who ruled from 1304-1237 BC. These pies were thought to be an early form of a sweet pastry, with a crust 
+            made of oats, rye, barley or wheat and a filling made of honey.</p>
+            <p>A 1st-century Roman cookbook made various mentions of recipes that needed a pie tin of sorts, and often used fillings of seafood
+            and many different types of meats.</p>
+            <p>
         `
     },
 
