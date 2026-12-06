@@ -436,7 +436,7 @@ const pages = {
         title: "Famous Pies",
         content: `
            <h3>Little Jack Horner</h3>
-           <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:/<p>
+           <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:<p>
            <p>Little Jack Horner</p>
            <p>Sat in the corner,<p>
           <p> Eating a Christmas pie;</p>
@@ -459,9 +459,19 @@ const pages = {
             <p>The earliest record of pies were found on a Sumerian tablet sometime before 2000 BC, as well as on the walls of the tomb
             of Pharaoh Ramesses II, who ruled from 1304-1237 BC. These pies were thought to be an early form of a sweet pastry, with a crust 
             made of oats, rye, barley or wheat and a filling made of honey.</p>
-            <p>A 1st-century Roman cookbook made various mentions of recipes that needed a pie tin of sorts, and often used fillings of seafood
+            <p>A 1st-century Roman cookbook made various mentions of recipes that needed a pie case, and often used fillings of seafood
             and many different types of meats.</p>
-            <p>
+            <p>In Medieval times, pies were most commonly savory meat pies made over an open fire.</p>
+            <p>The earliest pie dough was most likely an inedible mixture of rye flour and water. This was used to make 'cofyns', a pastry shell
+            that was meant to be used as a baking dish and not eaten. Ceramic pie dishes were not used until the 16th century.</p>
+            <p>The serving of the first cherry pie was to Queen Elizabeth I in the 16th century.</p>
+            <p>Fresh fruit did not become used in pies until the 16th century, when sugar dropped in price due to the use of slavery on sugar plantations.</p>
+            <p>Some sources claim that during the Puritan era, mince pie was banned from being eaten since it was considered a 'frivolous activity'. </p>
+            <p>In 1615, one of the first recipes for puff pastry was recorded, most likely for use in a tart or a pie.</p>
+            <p>Pumpkin pie became popular in England in the 1650s.</p>
+            <p>Colonists brought pie recipes to the Americas and adapted them in order to create a food that carried them through harsh winters.</p>
+            <p>In the 1870s, pies were depopularized by nutrition science, industrialization and women working, leaving pies to be mostly had at special occasions.</p>
+            <p>Pie had a rebound in the 1950s in America, when commercial foods like Jello, ready-made crust and Cool Whip made it easier to make pies faster.</p>
         `
     },
 
