@@ -435,19 +435,14 @@ const pages = {
     famous: {
         title: "Famous Pies",
         content: `
-            <p>Some of the world's most famous pies include:</p>
-
-            <h3>Apple Pie</h3>
-            <p>A classic dessert loved around the world.</p>
-
-            <h3>Pumpkin Pie</h3>
-            <p>A holiday favorite flavored with cinnamon and spices.</p>
-
-            <h3>Key Lime Pie</h3>
-            <p>A famous Florida dessert with a tangy filling.</p>
-
-            <h3>Pecan Pie</h3>
-            <p>A sweet pie filled with pecans and a rich filling.</p>
+           <h3>Little Jack Horner<h3>
+           <p>There is a popular Mother Goose Nursery Rhyme called Little Jack Horner that goes:<p>
+           <p>Little Jack Horner<p>
+           <p>Sat in the corner,<p>
+          <p> Eating a Christmas pie;<p>
+          <p> He put in his thumb,
+          <p> And pulled out a plum,<p>
+          <p> And said, "What a good boy am I!"<p>
         `
     },
 
