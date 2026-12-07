@@ -8,6 +8,8 @@ const pies = {
             "Apple pie is a classic dessert made with fresh apples, cinnamon, sugar, and a flaky golden crust.",
         ingredients:
             "Apples, flour, butter, sugar, cinnamon, and nutmeg.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
        
     },
 
@@ -18,6 +20,8 @@ const pies = {
             "Key Lime Pie is a refreshing dessert with a creamy, sweet, and tangy lime filling and a graham cracker crust.",
         ingredients:
             "Key lime juice, condensed milk, egg yolks, and graham crackers.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
         
     },
 
@@ -28,6 +32,8 @@ const pies = {
             "Blueberry pie is a delicious fruit pie filled with sweet, juicy blueberries and surrounded by a buttery crust.",
         ingredients:
             "Blueberries, sugar, flour, lemon juice, and butter.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
         
     },
 
@@ -38,6 +44,8 @@ const pies = {
             "Lemon meringue pie is a sweet and tangy dessert with a creamy lemon filling and fluffy toasted meringue.",
         ingredients:
             "Lemons, sugar, eggs, butter, cornstarch, and pie crust.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
        
     },
 
@@ -48,6 +56,8 @@ const pies = {
             "Cherry pie is a classic fruit dessert filled with sweet and tart cherries inside a flaky golden crust.",
         ingredients:
             "Cherries, sugar, flour, lemon juice, butter, and pie crust.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
       
     },
 
@@ -58,6 +68,8 @@ const pies = {
             "Banana cream pie is a delicious dessert filled with fresh bananas, creamy custard, and whipped cream.",
         ingredients:
             "Bananas, milk, sugar, eggs, vanilla, whipped cream, and pie crust.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
        
     },
 
@@ -68,6 +80,8 @@ const pies = {
             "Pumpkin pie is a traditional dessert made with smooth pumpkin filling and warm autumn spices.",
         ingredients:
             "Pumpkin puree, eggs, evaporated milk, sugar, cinnamon, nutmeg, and pie crust.",
+            fact:
+            "Apple pie is one of the most recognizable American desserts!"
         
     }
 };
