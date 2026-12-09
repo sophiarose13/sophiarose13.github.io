@@ -435,15 +435,15 @@ const pages = {
         title: "Fun Facts About Pies",
         content: `
             <h3>🥧 Fun Pie Facts</h3>
-        <ul>- The first pie ever thrown in a movie was in the film 'A Noise From The Deep', which came out in 1913.</ul>
-        <ul>A 1999 Vermont law says that you have to serve a slice of apple pie with a wedge of cheddar cheese or a glass of cold milk. </ul>
-         <ul>- According to a survey done by the American Pie Council and Crisco in 2008, 35% of people say they've had pie for breakfast.</ul>
-          <ul>- In medieval England, pies were actually called 'pyes'.</ul>
-           <ul>- In Shakespeare's 'Titus Andronicus' includes a scene where two characters are baked into a pie.</ul>
-            <ul>- January 23rd is National Pie Day in the USA and was started in Boulder, Colorado.</ul>
-             <ul>- The first apple pie recipe was printed in England in 1381.</ul>
-              <ul>- Pie made from robins was once popular, but Woodrow Wilson signed the Migratory Bird Act in 1918, protecting the species and effectively banning the pie.</ul>
-              <ul>- An estimated 50,000,000 pies are eaten every single Thanksgiving Day.</ul>
+        <ul> - The first pie ever thrown in a movie was in the film 'A Noise From The Deep', which came out in 1913.</ul>
+        <ul> - A 1999 Vermont law says that you have to serve a slice of apple pie with a wedge of cheddar cheese or a glass of cold milk. </ul>
+         <ul> - According to a survey done by the American Pie Council and Crisco in 2008, 35% of people say they've had pie for breakfast.</ul>
+          <ul> - In medieval England, pies were actually called 'pyes'.</ul>
+           <ul> - In Shakespeare's 'Titus Andronicus' includes a scene where two characters are baked into a pie.</ul>
+            <ul> - January 23rd is National Pie Day in the USA and was started in Boulder, Colorado.</ul>
+             <ul> - The first apple pie recipe was printed in England in 1381.</ul>
+              <ul> - Pie made from robins was once popular, but Woodrow Wilson signed the Migratory Bird Act in 1918, protecting the species and effectively banning the pie.</ul>
+              <ul> - An estimated 50,000,000 pies are eaten every single Thanksgiving Day.</ul>
         `
     },
 
