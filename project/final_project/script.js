@@ -434,7 +434,7 @@ const pages = {
     facts: {
         title: "Fun Facts About Pies",
         content: `
-            <h3>🥧 Fun Pie Facts</h3>
+            <h3>🥧 Pie Facts</h3>
         <ul> - The first pie ever thrown in a movie was in the film 'A Noise From The Deep', which came out in 1913.</ul>
         <ul> - A 1999 Vermont law says that you have to serve a slice of apple pie with a wedge of cheddar cheese or a glass of cold milk. </ul>
          <ul> - According to a survey done by the American Pie Council and Crisco in 2008, 35% of people say they've had pie for breakfast.</ul>
