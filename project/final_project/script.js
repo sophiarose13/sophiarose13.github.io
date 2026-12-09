@@ -435,11 +435,11 @@ const pages = {
         title: "Fun Facts About Pies",
         content: `
             <h3>🥧 Fun Pie Facts</h3>
-        <ul>The first pie ever thrown in a movie was in the film 'A Noise From The Deep', which came out during 1913.</ul>
-         <ul></ul>
-          <ul></ul>
-           <ul></ul>
-            <ul></ul>
+        <ul>- The first pie ever thrown in a movie was in the film 'A Noise From The Deep', which came out in 1913.</ul>
+         <ul>- According to a survey done by the American Pie Council and Crisco in 2008, 35% of people say they've had pie for breakfast.</ul>
+          <ul>- In medieval England, pies were actually called 'pyes'.</ul>
+           <ul>- In Shakespeare's 'Titus Andronicus' includes a scene where two characters are baked into a pie.</ul>
+            <ul>- January 23rd is National Pie Day in the USA.</ul>
              <ul></ul>
               <ul></ul>
         `
