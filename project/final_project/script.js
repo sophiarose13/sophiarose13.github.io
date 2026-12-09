@@ -9,7 +9,7 @@ const pies = {
         ingredients:
             "Apples, flour, butter, sugar, cinnamon, and nutmeg.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "Pioneers without fresh apples made 'mock apple pie' out of crackers, spices, water and sugar."
        
     },
 
@@ -21,7 +21,7 @@ const pies = {
         ingredients:
             "Key lime juice, condensed milk, egg yolks, and graham crackers.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "Key Lime Pie was invented in the Florida Keys!"
         
     },
 
@@ -33,7 +33,7 @@ const pies = {
         ingredients:
             "Blueberries, sugar, flour, lemon juice, and butter.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "Wild Blueberry Pie is the official dessert of Maine!"
         
     },
 
@@ -45,7 +45,7 @@ const pies = {
         ingredients:
             "Lemons, sugar, eggs, butter, cornstarch, and pie crust.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "Even a trace of egg yolk in the meringue will keep it from whipping properly."
        
     },
 
@@ -57,7 +57,7 @@ const pies = {
         ingredients:
             "Cherries, sugar, flour, lemon juice, butter, and pie crust.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "In some cultures, cherry pie is associated with good fortune and love!"
       
     },
 
@@ -69,7 +69,7 @@ const pies = {
         ingredients:
             "Bananas, milk, sugar, eggs, vanilla, whipped cream, and pie crust.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "A survey of soldiers in the 1950s ranked banana cream pie as their #1 dessert."
        
     },
 
@@ -81,7 +81,7 @@ const pies = {
         ingredients:
             "Pumpkin puree, eggs, evaporated milk, sugar, cinnamon, nutmeg, and pie crust.",
             fact:
-            "Apple pie is one of the most recognizable American desserts!"
+            "Post Civil War, Southerns argued that pumpkin pie was the North's way of imposing their tradition on the South, where sweet potato pie was more traditional."
         
     }
 };
